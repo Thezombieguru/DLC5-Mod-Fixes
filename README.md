@@ -61,7 +61,7 @@ full changelog coming soon, currently working on it. co-op is largley untested a
 
 - Map has a more green, swampy appearance
 - Bump sounds and door opening sounds restored/fixed
-- Storage sign lit green
+- Doctor's Quarters sign lit green
 - Wunderwaffe function, and appearance adjusted, appearance WIP
 - Fishing hut spawn zone no longer active when closed
 - Comms room and anywhere else that zombies could path to closed areas fixed
